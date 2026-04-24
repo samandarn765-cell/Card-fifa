@@ -1,0 +1,84 @@
+{
+    "fottballers": [
+        {
+            "id": 1,
+            "name": "Ronaldo",
+            "age": 41,
+            "position": "Forward",
+            "club": "Al-NASR",
+            "image": "https://i.pinimg.com/236x/18/60/67/186067c3c81040a68a049b9344b9f995.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Messi",
+            "age": 38,
+            "position": "Forward",
+            "club": "Inter Miami",
+            "image": "https://i.pinimg.com/736x/10/cd/f9/10cdf981b4effdf42c50c6a715aab97c.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Neymar Jr",
+            "age": 35,
+            "position": "Forward",
+            "club": "Santos",
+            "image": "https://assets-us-01.kc-usercontent.com/31dbcbc6-da4c-0033-328a-d7621d0fa726/998d68a1-6aab-4006-a92c-495e6de807b4/2025-11-20T051804Z_1523611968_UP1ELBK0EQ1OC_RTRMADP_3_SOCCER-BRAZIL-SAN-MIR.JPG?ver=03-06-2025?w=3840&q=75"
+        },
+        {
+            "id": 4,
+            "name": "Kylian Mbappe",
+            "age": 27,
+            "position": "Forward",
+            "club": "Real Madrid",
+            "image": "https://hayters.com/wp-content/uploads/2024/07/real-madrid-unveils-new-signing-kylian-mbappe-Large.jpeg"
+        },
+        {
+            "id": 5,
+            "name": "Mohamed Salah",
+            "age": 32,
+            "position": "Forward",
+            "club": "Liverpool",
+            "image": "https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_md_2x/f_auto/primary/dc2dhz4zeraeuoeqeimw"
+        },
+        {
+            "id": 6,
+            "name": "Julian Alvarez",
+            "age": 24,
+            "position": "Forward",
+            "club": "Atletico Madrid",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDn6Azkrzr8ULOzZi48DVhXswNChkU3sOo5A&s"
+        },
+        {
+            "id": 7,
+            "name": "Harry Kane",
+            "age": 30,
+            "position": "Forward",
+            "club": "Bayern Munich",
+            "image": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/9450/live/5d7f2e30-a46a-11f0-8c79-29eeaf2ea52d.jpg"
+        },
+        {
+            "id": 8,
+            "name": "Lamine Yamal",
+            "age": 16,
+            "position": "Winger",
+            "club": "Barcelona",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPYNICq7TA5725vE3fPVHZst9L0d4a83hdPg&s"
+        },
+        {
+            "id": 9,
+            "name": "Ousmane Dembele",
+            "age": 26,
+            "position": "Winger",
+            "club": "Paris Saint-Germain",
+            "image": "https://one.uz/uploads/posts/2025-09/dembele-oltin-topni-olgach-his-tuygularini-bildirdi-23344-1.webp"
+        },
+        {
+            "id": 10,
+            "name": "Son Heung-min",
+            "age": 31,
+            "position": "Forward",
+            "club": "Tottenham Hotspur",
+            "image": "https://static01.nyt.com/athletic/uploads/wp/2024/09/27091649/son-heung-min-1.jpg?width=1200&height=1200&fit=cover"
+        }
+    ]
+}
